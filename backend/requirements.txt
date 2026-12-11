@@ -10,7 +10,7 @@ anthropic==2.10.0
 opencv-python-headless==5.1.0.95
 numpy==2.5.5
 # OCR (pip-only; Tesseract is used instead if installed + `pip install pytesseract`)
-rapidocr==3.10.0
+rapidocr==3.10.1
 onnxruntime==1.32.0
 pytest==9.2.0
 psutil==7.2.2
